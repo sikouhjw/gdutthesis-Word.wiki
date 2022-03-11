@@ -67,7 +67,7 @@
 | 摘-key          | 摘要的关键词      |
 
 ### 修改样式
-不建议您修改已有样式，如果您认为样式不符合学校规定，请提交 [issue](https://github.com/sikouhjw/gdutthesis-Word/issues) 或与 [support_gdutthesis@163.com](mailto:support_gdutthesis@163.com) 联系。
+不建议您修改已有样式，如果您认为样式不符合学校规定，请提交 [issue](https://github.com/sikouhjw/gdutthesis-Word/issues)、[discussion](https://github.com/sikouhjw/gdutthesis-Word/discussions) 或与 [support_gdutthesis@163.com](mailto:support_gdutthesis@163.com) 联系。
 
 如果您需要新建、修改样式，请参考《[向快速样式库中添加样式和从中删除样式](https://support.microsoft.com/zh-cn/office/%E5%90%91%E5%BF%AB%E9%80%9F%E6%A0%B7%E5%BC%8F%E5%BA%93%E4%B8%AD%E6%B7%BB%E5%8A%A0%E6%A0%B7%E5%BC%8F%E5%92%8C%E4%BB%8E%E4%B8%AD%E5%88%A0%E9%99%A4%E6%A0%B7%E5%BC%8F-21c5b9de-b19e-4575-bc87-cb2b55ece224)》和 Wiki 其它内容。
 
@@ -104,7 +104,7 @@
 
 如果您需要删除某个内容控件，请将该内容控件选中，按两次 Delete 键或三次 Backspace 键。
 
-如果您认为某些地方的内容控件提示信息不够合理，请提交 [issue](https://github.com/sikouhjw/gdutthesis-Word/issues) 或与 [support_gdutthesis@163.com](mailto:support_gdutthesis@163.com) 联系。
+如果您认为某些地方的内容控件提示信息不够合理，请提交 [issue](https://github.com/sikouhjw/gdutthesis-Word/issues)、[discussion](https://github.com/sikouhjw/gdutthesis-Word/discussions) 或与 [support_gdutthesis@163.com](mailto:support_gdutthesis@163.com) 联系。
 
 如果您希望深入了解『内容控件』功能，请阅读《[在 Word 中显示"开发工具"选项卡](https://support.microsoft.com/zh-cn/office/%E5%9C%A8-word-%E4%B8%AD%E6%98%BE%E7%A4%BA-%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7-%E9%80%89%E9%A1%B9%E5%8D%A1-e356706f-1891-4bb8-8d72-f57a51146792)》《[Word 中的内容控件](https://docs.microsoft.com/zh-cn/office/client-developer/word/content-controls-in-word)》。
 
