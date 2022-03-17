@@ -92,12 +92,19 @@
 | 公式              | 适用单行公式的构件      |
 | 附录-*            | 适用附录的*的构件       |
 
+#### 自动图文集注意事项
 在使用自动图文集的时候要注意，插入任一内容后，其格式可能会有问题，这时需要用户
 1. 将光标放置于内容的某一段中；
 2. 此时『样式』组会提示此段在使用哪一个样式；
 3. 单击被提示的样式。
 
 此时该段的格式更新正确，循环上述过程直到内容的全部段落更新正确。在 Microsoft Community 中也有人遇到了同样的问题《[office 自动图文集插入后会缩进一段，导致格式错误](https://answers.microsoft.com/zh-hans/msoffice/forum/all/office/d5afb9f6-cdcd-4dfb-aecc-7729ef37178f)》，但没有解决方案。
+
+还需注意，[自动图文集的内容可能会消失](https://github.com/sikouhjw/gdutthesis-Word/discussions/5)，这种情况[曾经出现在 Word 2016 中](https://github.com/sikouhjw/gdutthesis-Word/discussions/8#discussioncomment-2358069)，提供两种解决思路：
+1. 打开模板后输出自动图文集的内容，然后再手动保存到自动图文集，此时可选择保存到 `Normal.dotm` 中；
+2. 使用更新版本的 Word，例如 Word 2019。
+
+创建自动图文集内容参考《[在 Word 和 word Outlook 中使用文档部件和自动图文集](https://support.microsoft.com/zh-cn/office/%E5%9C%A8-word-%E5%92%8C-word-outlook-%E4%B8%AD%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E9%83%A8%E4%BB%B6%E5%92%8C%E8%87%AA%E5%8A%A8%E5%9B%BE%E6%96%87%E9%9B%86-7a527697-058f-4967-b8f1-aae0774e4813)》。
 
 ### 内容控件
 本模板添加了许多内容控件，旨在方便、规范用户输入，提示用户如何输入，用户只需要在内容控件处输入、选择，即可完成模板的部分撰写。
